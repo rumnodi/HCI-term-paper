@@ -1,0 +1,451 @@
+%%
+%% This is file `main.tex' based on `sample-sigconf.tex' (q.v. for spurce of that,
+%%
+%% IMPORTANT NOTICE:
+%% 
+%% For the copyright see the original source file `sample-sigconf.tex'
+%% in the `Sample' folder.
+%%
+%% For distribution of the original source see the terms
+%% for copying and modification in the file samples.dtx.
+%% 
+%% This generated file may be distributed as long as the
+%% original source files, as listed above, are part of the
+%% same distribution. (The sources need not necessarily be
+%% in the same archive or directory.)
+%%
+%% Commands for TeXCount
+%TC:macro \cite [option:text,text]
+%TC:macro \citep [option:text,text]
+%TC:macro \citet [option:text,text]
+%TC:envir table 0 1
+%TC:envir table* 0 1
+%TC:envir tabular [ignore] word
+%TC:envir displaymath 0 word
+%TC:envir math 0 word
+%TC:envir comment 0 0
+%%
+%%
+%% The first command in your LaTeX source must be the \documentclass command.
+
+%% NOTE that a single column version is required for 
+%% submission and peer review. This can be done by changing
+%% the \doucmentclass[...]{acmart} in this template to 
+%%\documentclass[manuscript,review,anonymous]{acmart}
+%% This version is used for drafting and final submission
+\documentclass[sigconf]{acmart}
+\usepackage{tikz}
+\usepackage{caption} % To allow captions outside of figures
+\usetikzlibrary{shapes.geometric, arrows}
+
+\tikzstyle{process} = [rectangle, text width=5cm, minimum height=1cm, text centered, draw=black, fill=orange!30]
+\tikzstyle{arrow} = [thick,->,>=stealth]
+\tikzstyle{decision} = [diamond, minimum width=3cm, minimum height=1cm, text centered, draw=black, fill=green!30]
+\tikzstyle{startstop} = [rectangle, rounded corners, text width=5cm, minimum height=1cm,text centered, draw=black, fill=red!30]
+
+
+%% 
+%% To ensure 100% compatibility, please check the white list of
+%% approved LaTeX packages to be used with the Master Article Template at
+%% https://www.acm.org/publications/taps/whitelist-of-latex-packages 
+%% before creating your document. The white list page provides 
+%% information on how to submit additional LaTeX packages for 
+%% review and adoption.
+%% Fonts used in the template cannot be substituted; margin 
+%% adjustments are not allowed.
+
+%%
+%% \BibTeX command to typeset BibTeX logo in the docs
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    \normalfont B\kern-0.5em{\scshape i\kern-0.25em b}\kern-0.8em\TeX}}}
+
+%% Rights management information.  This information is sent to you
+%% when you complete the rights form.  These commands have SAMPLE
+%% values in them; it is your responsibility as an author to replace
+%% the commands and values with those provided to you when you
+%% complete the rights form.
+\setcopyright{acmlicensed}
+\copyrightyear{2024}
+\acmYear{2024}
+\acmDOI{XXXXXXX.XXXXXXX}
+
+%% These commands are for a PROCEEDINGS abstract or paper.
+\acmConference[Conference acronym 'XX]{Make sure to enter the correct
+  conference title from your rights confirmation email}{June 03--05,
+  2018}{Woodstock, NY}
+%
+%  Uncomment \acmBooktitle if th title of the proceedings is different
+%  from ``Proceedings of ...''!
+%
+%\acmBooktitle{Woodstock '18: ACM Symposium on Neural Gaze Detection,
+%  June 03--05, 2018, Woodstock, NY} 
+\acmISBN{978-1-4503-XXXX-X/18/06}
+
+
+%%
+%% Submission ID.
+%% Use this when submitting an article to a sponsored event. You'll
+%% receive a unique submission ID from the organizers
+%% of the event, and this ID should be used as the parameter to this command.
+%%\acmSubmissionID{123-A56-BU3}
+
+%%
+%% For managing citations, it is recommended to use bibliography
+%% files in BibTeX format.
+%%
+%% You can then either use BibTeX with the ACM-Reference-Format style,
+%% or BibLaTeX with the acmnumeric or acmauthoryear sytles, that include
+%% support for advanced citation of software artefact from the
+%% biblatex-software package, also separately available on CTAN.
+%%
+%% Look at the sample-*-biblatex.tex files for templates showcasing
+%% the biblatex styles.
+%%
+
+%%
+%% The majority of ACM publications use numbered citations and
+%% references.  The command \citestyle{authoryear} switches to the
+%% "author year" style.
+%%
+%% If you are preparing content for an event
+%% sponsored by ACM SIGGRAPH, you must use the "author year" style of
+%% citations and references.
+%% Uncommenting
+%% the next command will enable that style.
+%%\citestyle{acmauthoryear}
+
+%%
+%% end of the preamble, start of the body of the document source.
+
+%% % Location of your graphics files for figures, here a sub-folder to the main project folder
+
+
+
+\begin{document}
+
+%%
+%% The "title" command has an optional parameter,
+%% allowing the author to define a "short title" to be used in page headers.
+\title{A case study examining the obstacles encountered by children  with Neuro-developmental disorder (NDD)  when interacting with technology}
+
+%%
+%% The "author" command and its associated commands are used to define
+%% the authors and their affiliations.
+%% Of note is the shared affiliation of the first two authors, and the
+%% "authornote" and "authornotemark" commands
+%% used to denote shared contribution to the research.
+
+
+
+\author{Seham Al Haque }
+\affiliation{%
+  \institution{Brac University}
+  \city{Dhaka}
+  \country{Bangladesh}}
+\email{seham.al.haque@g.bracu.ac.bd}
+
+\author{Rumman Nodi}
+\affiliation{%
+  \institution{Brac University}
+  \city{Dhaka}
+  \country{Bangladesh}}
+\email{rumman.nodi@g.bracu.ac.bd}
+
+\author{Tanzila Hossain}
+\affiliation{%
+  \institution{Brac University}
+  \city{Dhaka}
+  \country{Bangladesh}}
+ \email{tanzila.hossain@g.bracu.ac.bd}
+
+
+
+\author{Ayesha Bintee Rob}
+\affiliation{%
+  \institution{Brac University}
+  \city{Dhaka}
+  \country{Bangladesh}}
+   \email{ayesha.bintee.rob@g.bracu.ac.bd}
+
+\author{K M Abrar Ahsan}
+\affiliation{%
+  \institution{Brac University}
+  \city{Dhaka}
+  \country{Bangladesh}}
+   \email{km.abrar.ahsan@g.bracu.ac.bd}
+
+\authornote{All authors contributed equally to this research.}
+
+
+
+%%
+%% By default, the full list of authors will be used in the page
+%% headers. Often, this list is too long, and will overlap
+%% other information printed in the page headers. This command allows
+%% the author to define a more concise list
+%% of authors' names for this purpose.
+
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+\begin{abstract}
+ With advancement of technology, lives had changed. What did one consider an impossibility had now become a term of reality. Technology has the power to improve the lives of children with Neuro-development disorder (NDD).  Much of technology is not used for the said cause, hence in Bangladesh the potential of the said technology remains blurred.  NDD children face significant 
+challenges, including limited access to customize technology; tools designed for their unique needs, and  lack of awareness and guidance to navigate technological assets easily .
+
+This case study sheds light on the real-life struggles that families face as they try to support their children’s use of technology. It reveals an urgent need for innovative tech solutions that take into account the cultural and developmental realities of Bangladesh. By shining a light on these children—who often miss out on the benefits of technological advancements—we aim to encourage the creation of technology that is more inclusive, accessible, and designed with empathy for everyone.
+
+
+\textbf{Keywords: \textit{: Neuro-developmental Disorders, Bangladesh, Technology}} 
+
+\end{abstract}
+
+
+
+%%
+%% The code below is generated by the tool at: http://dl.acm.org/ccs.cfm
+%% Please copy and paste the code instead of the example below.
+%%
+\maketitle
+
+\section{Introduction}
+
+Neuro-developmental disorders also known as NDD, are types of disorders that dysregulate brain functions and has effect on neurological development which causes difficulties in social, cognitive, and emotional functioning. NDD consists various kinds of disorder, some of them are autism spectrum disorder or ASD, attention-deficit/hyperactive disorder or ADHD. NDD tends to originate in toddlers, children, and adolescents. However, they continue to persist well into adulthood or may go undiagnosed until adult years. There are instances in which a child outgrows the symptoms associated with an NDD. Neuro-developmental disorders are those that affect the development of a person. According to Verywellmind \cite{Blain2024},while autism and ADHD are probably the most common NDs, these conditions also include intellectual disabilities, learning disorders, and cerebral palsy, among others. Each of these conditions can affect memory, language, behavior, learning, emotions, and motor skills, but all these difficulties experienced by any person can be successfully kept at bay provided there is proper intervention, support, and accommodation.
+
+The difficulties with communication and social contact are common features of these disorders. Additional traits include abnormal patterns of behavior and activity, such as difficulties switching between activities, an attention to detail, and peculiar responses to sensations. Numerous people diagnosed with NDD may also exhibit increased or decreased sensitivity to lights, sounds and textures. People with neuro-developmental disorders may exhibit varying changes in their needs and abilities throughout time. Even though some individuals are capable of living independently, most have significant difficulties that necessitate lifelong care and support. The majority of the time, these disabilities are viewed as a barrier in people's lives, frequently affecting opportunities for academic and professional success. These can range from mild to severe, affecting each individual differently. Common characteristics include difficulties in understanding social cues, engaging in typical conversation, and forming relationships with others. Many individuals with NDD may also have sensory sensitivities, experiencing heightened or diminished responses to sounds, lights, textures, and other environmental factors.
+ASD and other NDDs are increasingly reported globally, at least in part owing to greater awareness and better diagnostic criteria. Consistent with these observations, recent estimates for the US find that ASD affected an estimated 1 in 36 children as of 2020, compared with 1 in 150 in the year 2000, while diagnosis rates for other NDDs, such as ADHD, also continue to increase. According to the WHO, about 1\% of the global population may be affected by ASD, though various studies put the larger percentage of different types of NDDs. In most developing countries, including Bangladesh, the rates are generally lower due not only to a lack of diagnostic tools but also culturally generated stigma and limited availability for specialized care. The study \cite{p4} demonstrates how countries with different income levels have different diagnosis rates. Given that there are few diagnostic resources and specialized therapies available, NDD is often overlooked in low-resource environments. This leads to decreased accessibility to critical support services and reduced estimated rates of prevalence. 
+In Bangladesh, NDD has gained more attention recently, especially because of national and international neurodevelopmental disorders advocate Saima Wazed Hossain. The study \cite{p2}  indicates that  the number of children exhibiting behavioral and conduct problems increased by 21\% between 2019 and 2020. This rate may appear lower than estimations from around the world, but it probably represents underreporting because of cultural prejudice, ignorance, and restricted access to diagnostic resources in rural and underdeveloped areas. In Bangladesh, the frequency of ASD varied between 0.15 and 0.8\%. Alarmingly high prevalence (3\%) was reported in Dhaka city. In 2001, the urban hospital identified autism in just 12 children; by 2009, that number had increased to 105. Increased parental awareness, increasing incidence, and better diagnostic tools are all contributing to an increase in the number of recorded cases linked to autism.
+
+People with NDD are reportedly receiving all the support and education they require in recent years, but there are still certain obstacles, particularly in developing nations like Bangladesh.
+In the study \cite{p6} Smiling Children Special School and CRP Savar are two examples of special schools that offer structured programs with Individualized Education Plans (IEPs) that are supported by certified instructors and therapists. Essential therapeutic services like speech, occupational, and physical therapy are provided in these institutions. These assist kids in developing their physical and communicative skills, which enhances their capacity for learning. Additionally, parental involvement is strongly encouraged. However, many children with NDD are deprived from this opportunity as many families cannot afford due to the high costs of education, therapy, and transportation. Social prejudice and a lack of governmental support is also a barrier in the development of more comprehensive educational programs. Non-governmental organizations (NGOs) and increasing societal awareness are driving improvements, but more government action and funding are required to make significant progress. 
+
+Children with NDD often face significant challenges when interacting with technology due to their distinct cognitive, sensory, and communication needs. While technology plays a vital role in enhancing our learning, communication and social engagement, excluding the needs of children with autism when designing such technologies is unacceptable. The study \cite{p3} tries to identify the key difficulties when interacting with technology, faced by individuals with autism, one of the disorders of NDD which includes- sensory sensitivity, cognitive overload and difficulties with adaptability. For example, any unexpected changes in the interface can cause severe stress to the children with autism that hinders effective interaction with the device. The study \cite{p1}  talks about how banners, advertisements and animations impact users which colors the user’s attitude negatively towards the product. Moreover, they found how irrelevant elements of an application diverts an user with autism more often than a non-autistic user. Since, the attention span of individuals with autism is lesser, they are less likely to complete their intended task without being distracted. They conclude the lack of implication of HCI in the web-application field.
+
+So far, we have discussed some of the generalized challenges faced by children with neuro-developmental disorders. However, a middle-income country like ours, has its own set of unique challenges due to cultural misconceptions and a lack of locally relevant research on these disorders and technology. While Computer-supported intervention tools have been developed and deployed at times to support children with neuro-developmental disorders, the general population in Bangladesh remains largely unaware of these robust technological solutions and opportunities \cite{p5}. Our lack of awareness and poor socioeconomic status impacts public attitude towards technology for them. 
+
+Based on our research so far, it is evident that while studies on neuro-developmental disorders have expanded, research specifically focused on the intersection of children with neuro-developmental disorders and technology remains limited in our country. In our technology driven world, this gap is concerning as access to technology is essential for personal, educational, and social development. Unfortunately, even today, most technologies are not developed with the specific needs of children with neuro-developmental disorders in mind. Given the critical role that technology plays in modern life, there is an urgent need for more focused research and innovation to ensure that these technologies are both accessible and effective for children on the neuro-developmental disorders spectrum. This recognition of the current research gap and the urgent need for solutions is what prompted our focus on this study. 
+
+Understanding the urgency of designing technology that satisfies the specific needs of children with NDD in the context of Bangladesh, we aim to contribute to this area through our research. Our initial focus is to identify the types of technologies that the children with NDD typically engage with and the challenges they encounter. Furthermore, we seek to understand how these challenges affect their learning and social interactions. Finally, we wish to identify the strategies or measures that can improve the accessibility and effectiveness of technology for children with neuro-developmental disorders. With these goals in mind, we came up with the following research questions: 
+
+
+ 
+
+\begin{itemize}
+    \item Q1: What are the challenges faced by children with NDD when using technology, and how do these impact their learning and engagement?
+    \item Q2: What strategies or adaptations can improve the accessibility and usability of technology for children with neurodevelopmental disorders?
+   
+\end{itemize}
+
+\section{Related works}
+Research has investigated how children with Autism Spectrum Disorder (ASD) engage with technology, revealing various challenges and possibilities. One notable study, titled "Towards Developing A Mobile-Based Care for Children with Autism Spectrum Disorder (mCARE) in Low and Middle-Income Countries (LMICs) Like Bangladesh," focuses on creating a mobile care system specifically designed for children with ASD in LMICs. It highlights mobile technology's potential to address infrastructure and resource issues while also identifying significant challenges, including limited tech access, insufficient tailored content, and cultural barriers that hinder effective usage \cite{sarker2021improving}.
+
+A relevant study titled \cite{zaki2017towards} "Towards Developing a Learning Tool for Children with Autism" focuses on designing educational tools specifically for children with ASD. The research highlights that while technology can provide tailored and adaptive learning experiences, there are significant challenges in creating interfaces that cater to the distinct sensory and cognitive needs of these children. It stresses the importance of user-centered design and continuous testing with the intended users to ensure that these tools are both effective and accessible.
+
+The study \cite{ntalindwa2019use} titled "The Use of Information Communication Technologies Among Children With Autism Spectrum Disorders: Descriptive Qualitative Study" explores how children with ASD interact with various Information and Communication Technologies (ICTs). It reveals that while some children thrive on the structured and predictable nature of these technologies, others may experience challenges such as overstimulation or frustration from content that isn't tailored to their needs. The research emphasizes the crucial role of caregivers and educators in choosing and adapting these technologies to meet the unique requirements of each child.
+
+The article titled "Confronting Autism in Urban Bangladesh: Unpacking Infrastructural and Cultural Challenges" examines the complex barriers that children with autism face in city settings. It highlights how issues like a lack of specialized support services and accessible technology, combined with cultural stigma, can restrict their social and educational opportunities. The study emphasizes that addressing these challenges requires not just advancements in technology but also significant changes in policies and shifts in community attitudes to foster a more supportive environment \cite{ehsan2018confronting}.
+
+
+The study titled \cite{ntalindwa2019use} "The Use of Information Communication Technologies Among Children With Autism Spectrum Disorders: Descriptive Qualitative Study" examines how children with autism currently utilize information and communication technologies (ICTs). The research focuses on identifying both the advantages and the challenges these tools present, shedding light on their potential to enhance communication, social skills, and educational outcomes for children with ASD. Additionally, it addresses concerns raised by caregivers and educators regarding the effectiveness and suitability of these technologies.
+
+The paper investigated how to best design smart technologies to aid children with autism by  reviewing  149 articles collected using an extensive systematic search on three prominent databases - ACM Digital Library (ACM DL), IEEE Xplore, and PubMed to grasp the current available technology and their utilization. The articles were selected for open coding by using Atlas.ti and collectively identified 34 initial codes to answer their primary research question on how to best design smart technologies to aid children with autism and proposed guidelines for designing \cite{sharmin2018research}
+
+The paper highlights how innovation in technology would allow the inclusion of ASD;   emphasizing the need for more research on their effectiveness in real-world settings and how technologies like computer-based training and virtual reality would  support individuals with ASD; by promoting independence and enriching the quality of their lifestyle. \cite{bolte2010can}
+
+The paper examines existing studies on ASD prevalence in South Asia, focusing on data from Bangladesh, India, and Sri Lanka. Reported prevalence ranges from 0.09 percent in India to 1.07 percent  in Sri Lanka that indicates up to one in 93 children have ASD in this region. Alarmingly high prevalence (3percent ) was reported in Dhaka city. Study sample sizes ranged from 374 in Sri Lanka to 18,480 in India. The age range varied between 1 and 30 years. No studies were found which reported the prevalence of ASD in Pakistan, Nepal, Bhutan, Maldives and Afghanistan. It points out inconsistencies in diagnostic approaches due to socio-economics and highlights the absence of research in other South Asian nations. The study calls for more extensive and standardized research to support public health policy development in  determination of spectrum of ASD, enabling the usage of diagnostic tools that are applicable, culturally acceptable, and cost-effective to benefit the individuals with ASD.\cite{hossain2017autism}
+
+The paper highlights  that many parents had limited knowledge of autism before their child's diagnosis and faced insufficient support from schools. They were unhappy with the quality of teacher training and school facilities, emphasizing the need for improved education, training, tools  and societal awareness to better care for autistic children. The research underscores the importance of stronger support systems and better-trained staff in schools to enhance the quality of life for these children.\cite{preity2017views}
+
+These studies collectively underscore the complexity of integrating technology into the lives of children with autism, highlighting the need for context-specific, culturally sensitive, and user-centered approaches. Our research builds upon this foundation by specifically examining the obstacles children with autism encounter when interacting with technology, providing a nuanced understanding of the barriers that hinder effective engagement and suggesting pathways for more inclusive technological development. 
+
+\section{Methodology}
+In order to perform our research, We have employed a qualitative case study approach, aiming to identify the obstacles children with autism and neurodevelopmental disorder (NDD) encounter when interacting with technology.
+Considering the complexity and individual variation of each case we have adopted a qualitative methodology to gain in-depth personal and contextual insights.
+The flow chart diagram below describes the research workflow methodology adopted for this paper. 
+\begin{center}
+    
+\begin{tikzpicture}[node distance=2cm]
+
+% Nodes
+\node (start) [startstop] {Define Research Objectives };
+\node (sampling) [process, below of=start] {Utilizing Sampling Techniques (Purposive Sampling)};
+\node (datacollection) [process, below of=sampling] {Data Collection (In-depth Interviews, Semi Structured Interviews)};
+\node (dataanalysis) [process, below of=datacollection] {Data Analysis (Qualitative interpretation of data, Coding, Thematic Analysis)};
+\node (findings) [process, below of=dataanalysis] {Findings (Summarizing Interview Data, Identifying Patterns)};
+\node (conclusion) [startstop, below of=findings] {Conclusion (Finalizing research and drawing conclusion, Discussion)};
+
+% Arrows
+\draw [arrow] (start) -- (sampling);
+\draw [arrow] (sampling) -- (datacollection);
+\draw [arrow] (datacollection) -- (dataanalysis);
+\draw [arrow] (dataanalysis) -- (findings);
+\draw [arrow] (findings) -- (conclusion);
+\end{tikzpicture}
+\end{center}
+\captionof{figure}{Workflow of the Research}
+
+For this case study, in addition to qualitative research techniques, we have used questionnaire, purposive sampling and a thematic framework for our analysis. Rather than using surveys, we conducted in-depth, semi-structured probing interviews with the parents of 10 individuals including children and adults with autism and NDD who attend the National Academy for Autism and Neurodevelopment Disabilities (NAAND), allowing us to gather comprehensive insights. Furthermore, we interviewed a professional currently employed at NAAND in order to aid our research findings. We selected the National Academy for Autism and Neurodevelopment Disabilities (NAAND), a government school in Bangladesh for gathering our research data, as it aligns with our focus on children with autism and neurodevelopmental disorders (NDD). Located in Segunbagicha of Dhaka city, it is an institution which is directed by the education ministry in Bangladesh. NAAND was established in 2019 with a purpose of supporting individuals with autism and other neuro-developmental disorders through offering both academic learning and skill development. Several mental health professionals including behavioural therapists, special education teachers,psychologists and counselors are present at the institution for the support and development of those children. 
+
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|p{2cm}|}
+\hline
+\textbf{role} & \textbf{study methods} & \textbf{Number of participants} \\ \hline
+parent & Semi Structured  interview  & 10  \\ \hline
+professional & Discussion & 1  \\ \hline
+
+\end{tabular}
+\caption{study method and number of participants}
+\end{table}
+
+\subsection{Parents of children with NDD}
+Parents were chosen to be the participants for the interview as they are typically the primary care givers for children with autism and NDD. Due to having constant engagement with the child, parents are able to provide necessary information regarding child's behaviour and responses to different stimuli including technology \cite{ritzema2018model}. Parents play a pivotal role in the decision making process for the children in terms of daily routines and have in depth knowledge of the real world obstacles that the child faces apart from clinical observations \cite{namazzi2020caring}.
+
+\subsubsection{Data collection}
+The preferred sampling method used for this research for gathering data is purposive sampling \cite{rai2015study}. Purposive sampling is a technique where the best suited participants are selected directly based on their qualification and relevance to the research domain. In this case study, since we have directly chosen specific participants which are parents of mentally disabled children(NDD) from a specific institution, it will fall under purposive sampling. 
+The interview was performed on-cite with 2 volunteers interviewing a single parent/care giver in a closed private setting . Each interview lasted from 15-25 minutes. At first, we respectfully stated our objectives for conducting our research and proceeded to build rapport in order to ensure free and frank conversation. we asked for their permission to record the interview after reassuring the privacy and confidentiality of their answers. Upon their consent, we carried out the semi structured questioning session which mostly focused on the three major factors, the child's present technological habit, the change in behaviour due to introducing technology and it's role in their overall mental health. Through further probing, we tried to delve deeper in each of the factors and find out in-depth information beneficial to our research topic. The cumulative collected data was then categorized and further analyzed into different themes \cite{clarke2017thematic} to determine any recurring patterns to understand the potential obstacles in technology usage by children with NDD.  
+
+\subsection{Professional working with NDD}
+A mental health professional's expertise and insight is crucial to this research as it deals with a sensitive topic of children with autism and neurodevelopmental disabilities \cite{dalwai2016qualitative}. They offer a comprehensive view of the child's mental, social and psychological development and can asses how technology creates an impact on these areas. 
+\subsubsection{Data collection}
+We engaged in an open discussion interview with a professional of NAAND who cooperated with us providing useful insights. Purposive sampling have been used here as well to select the mental health professional. After receiving the consent of the participant, We initiated the interview stating the purpose of research and conducted the process in a casual yet respectful manner. The discussion moved forward by asking pre-planned open ended questions that mainly focused on the participants perspective on the impact of children's' interaction with technology and the potential causes and solutions to the obstacles the children face during that interaction. The collected data was later analyzed to produce important research findings.
+
+\subsection{Ethical Consideration}
+The Ethical consideration for conducting research on autistic and neuro developmentally disabled children is crucial \cite{daley2013ethical}. We have taken permission from the ethical review board of the institution (NAAND) before initializing our research and maintained the necessary ethical guidelines throughout the interview. During data collection process, the participant's anonymity and confidentiality was maintained. The interview was conducted only after receiving proper consent from all participants. Social and ethical norms were followed during engagement with the participants, specially while probing on sensitive topics. Participant's ease and comfort was prioritized throughout the data collection process.   
+
+\section{Findings}
+In this section, we will present our findings derived from the in-depth interviews with 9 caregivers of children with neuro-developmental disorders (NDD). This section includes narratives  generated through inductive coding of the qualitative dataset. It gives us an overview of the parents’ perspective on the challenges their children face while interacting with technology, how technology usage impacts them and what the possible solutions are. 
+
+In order to better connect with the story, let's examine the types of devices they frequently use.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Age Group} & \textbf{Male} & \textbf{Female} \\ \hline
+10-15   & 2 & 1 \\ \hline
+16-20     & 2  & 2   \\ \hline
+20+      & 2 & 1   \\ \hline
+\end{tabular}
+\caption{Demographic information of the children}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Device} & \textbf{Number of Users} & \textbf{Percentage of Users} \\ \hline
+Computer   & 4  & 40\%  \\ \hline
+Mobile     & 10 & 100\%    \\ \hline
+Both & 4 & 40\%    \\ \hline
+
+\end{tabular}
+\caption{Device usage distribution}
+\end{table}
+
+
+\subsection{Challenges and Variability in Technology Use}
+The interviews with parents and caregivers of children with neuro-developmental disorders (NDD) revealed noticeable variability in how these children interact with technology, highlighting a broad spectrum of challenges and abilities. 
+
+To begin with, one of the most notable challenges faced by some children was their difficulty in understanding on-screen text. Several caregivers reported that their children often need assistance with devices and struggled to use them independently as they do not understand texts and the navigation process properly. While some required repeated guidance before they could effectively operate a phone, one child relied on help from an older sibling. In contrast, many children use their devices independently, showcasing their ability in accessing applications and understanding texts and familiar symbols without major issues. 
+
+However, none of the children used social media to connect with others. Most of them enjoyed talking to family members and relatives on the phone. While some can make calls independently without any difficulties, few struggle to read on-screen texts but manage to call by recognizing familiar numbers. One required assistance from family members to make calls. Two of the caregivers noted that the children utilizes voice-to-text technology and it has a positive impact on their life. However, the accuracy of the speech recognition technology is noticeably poor. 
+
+The kids engaged in a wide variety of technological activities. All of them consume various online contents, such as- gaming, watching cartoons, vlogs, and other entertaining videos being the most common activities. Many can search using keywords themselves, and some utilize voice search options. Two of the children expressed an impressive interest in graphic designing, with one excelling in digital art when given proper instruction. Another 14 year old kid showed interest in coding, although the parents could not afford a coding bootcamp. A thirteen year old girl caught our attention with her passion for drawing, dancing and singing. She actively uses youtube to pursue these interests which demonstrates  her ability to navigate technology autonomously.
+
+Through our interview with the caregivers, we learned both the potentials and the obstacles children with NDD face in accessing and engaging with technology. 
+
+\subsection{Role of caregivers}
+Caregivers of children with neuro-developmental disorders (NDD) have indispensable roles, but too many embark on this journey either underestimating the tools at their disposal or the impact they could have. It often seems that the caregivers are less informed about the power of their influence on child development. Due to this, they usually forget the significance of technology regarding their development. They frequently overlook the significance of technology for these children's development because of their lack of commitment to these children. For the majority of these children, their parents serve as their primary caregivers. According to the interview we conducted, two of the children's caregivers were their fathers, one child's caregiver was hired, and the majority of the children's caregivers were their mothers.
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Children} & \textbf{Primary Caregiver} \\ \hline
+1  & Hired someone  \\ \hline
+6 & Mother         \\ \hline
+2 & Father        \\ \hline
+1 & Both        \\ \hline
+
+\end{tabular}
+\caption{Primary Caregivers of Children with Neuro-developmental Disorders}
+\end{table}
+
+It is difficult for many caregivers to care for children with  neuro-developmental disorders (NDD) because they lack the necessary guidance, even when they want to help. It would be immensely helpful to have a system that helps instruct caregivers on  how to interact and assist with children with  neuro-developmental disorders (NDD). In the present, a more accessible technology is needed for children within the  neuro-developmental disorders (NDD) spectrum. For instance, some of the children have shown interest in creative fields such as graphic design and art. Two of the children displayed a natural talent for graphic design, with one of them excelling at creating art on a computer. If  they are shown the proper techniques in a structured manner, such children can learn these skills with ease. However caregivers often lack the tools and knowledge to foster such talents.
+In addition, parents are highly concerned about the destructive and objectionable content that their children can view on the internet. Most argue that the best way of protecting a child with NDD during internet usage is by providing an effective filtering mechanism specifically for such children. This concern brings into focus the need for a safer internet environment in which children can access learning resources without the fear of coming across offensive content. Secondly, one of the caregivers anticipated a great future for the child in this professional field by pointing out his interest in coding.
+However, because of the expensive cost, the family was unable to afford a bootcamp, which prevented the child from having the chance to develop his skills.  This shows a serious gap in employing available opportunities for children with NDD, whether it be by interest or talent. There is a serious need for less expensive, customized educational programs available, including boot camps and video tutorials, which must be made available for children with special needs. Resources such as these would give the caregivers an opportunity to develop their children's interests and give them a chance to shine in the areas in which they have shown promise, hence securing them a better future.
+
+\subsection{Cognitive and Behavioral Responses to Technology Use}
+During the interviews with parents and caregivers of children with neuro-developmental disorders (NDD), we gathered some insights regarding the cognitive and behavioral responses to technology use. 
+
+Most of the parents reported that the children use their devices intensively throughout the day, losing themselves in gaming, watching cartoons, vlogs and other entertaining videos. They also noted that the children appeared happy and focused while using their mobile or computers. However, some do not prefer to engage with others, often ignoring their surroundings and not wanting to respond when called. Many parents do not approve of such high screen time and  some attempt to limit it by taking their children's devices away. However, this approach often led to unpleasant reactions, as some children showed frustration and anger, sometimes resulting in tantrums. It was noted that the children do not have any fixed routine for device usage which raised the concern even more, as some children would engage with technology whenever they liked. Moreover, it was reported that few of them show symptoms like headache, irritability and eye strain due to excessive device usage.  
+
+Additionally, it was observed that the majority of the children often watched unpleasant and somewhat violent contents, which had a negative impact on them. For instance, one girl displayed behavioral changes, becoming anxious at night after watching horror videos. Another parent was concerned about her daughter being exposed to triggering themes such as suicide. 
+
+
+Conversely, there was noticeable positive impact as well. For instance, One parent shared that their son, who has been previously non-verbal, learned to talk through watching television. Few parents observe their children showing a promising interest in technology, which they believe will be very helpful for their future security.
+Overall, while technology can provide enjoyment and learning opportunities, it also poses challenges that impact children's cognitive and behavioral patterns.
+\subsection{Professional Insight: A Couselor's Veiwpoint}
+We had the privilege of interviewing a counseling psychologist from NAAND, which gave us valuable insights into the struggles faced by children with neuro-developmental disorders (NDD) and what opportunities are there for them. Our discussion looked into the challenges these children experience with technology, as found in our research, and the psychologist offered thoughtful suggestions on effective approaches for addressing these challenges. 
+
+
+The counselor began by highlighting the limitations faced by children with neuro-developmental disorders (NDD) with socialization, communication and repetitive behavior, that make them more vulnerable to technology addiction, compared to children without NDD. Due to their special psychological needs, addressing this addiction needs a more sensitive approach. Some recommendations in that regard- 
+
+\begin{itemize}
+    \item 	One of the key recommendations is to provide alternative forms of entertainment for the children. However, it can be really challenging in our society, due to not having appropriate elements to help with their limitations. While children without NDD can easily go out and engage with their peers as an alternative activity, children with NDD face many barriers due to various factors, such as- limited acceptance, lack of awareness, social stigma and misconceptions. For instance, one parent shared how her daughter struggled to interact with her classmates at school and often became upset about not having any friends saying, “She often says, ‘I don’t want to go to school anymore. Everyone is busy studying at lunchtime, and no one talks to me.’” To counter this, there should be additional support systems to help children with NDD engage more socially, increase entertainment and vocational opportunities for them more.
+    \item Technology is usually designed to be addictive. However, the psychologist proposed that a de-addiction process should be introduced. For instance, just as ads on online platforms can be annoying enough to reduce people’s screentime, similar mechanisms can be implemented to disrupt continuous usage of technology and encourage them to seek other forms of entertainment. 
+\end{itemize}
+
+
+Moreover, he added that laws should be strictly implemented to ensure technology’s accessibility.  We further discussed the potential of using technology as a learning tool for children with NDD. Given their unique needs, the psychologist emphasized that the learning contents must be specialized to serve them. Many children with NDD struggle with basic tasks, so he emphasized on the need for educational contents that offer step-to-step guidance depending on the severity of their condition. Moreover, these resources should be easily accessible to ensure the effective learning and development of children with NDD.
+
+
+\section{Limitation}
+
+The limitation of this study is lack of qualitative data. The sample size is not sufficient to draw a solid conclusion. Furthermore, since we are conducting the interviews of the guardians/parents, the data collected might be subjectively biased upon their interpretation of behavior of children with NDD when using technology.
+
+\section{Discussion}
+
+Technology holds significant potential to transform the lives of children with Neurodevelopmental Disorders (NDD) by enhancing their communication, learning, and social skills. With the growing penetration of mobile devices such as smartphones, tablets, and laptops across the globe, these tools are becoming more accessible, even in developing countries. What is often overlooked, however, is that the challenge is not simply about providing access to these devices, but about ensuring families understand how to use them effectively to support their children’s development.
+
+Initially, one might assume that the primary barrier preventing children with NDD from benefiting from technology is cost. After all, specialized devices and software for children with disabilities can be expensive, making them seem out of reach for many families, particularly in lower-income settings. However, research and interviews with families have revealed an unexpected reality: most families, even in developing countries, already own devices like smartphones, tablets, or laptops. These devices often have a range of built-in accessibility features designed to assist people with various cognitive, physical, or sensory challenges. The real issue is not that families lack access to technology, but that they are unaware of the accessibility features these devices offer, or how to use them effectively for their children.
+
+For example, accessibility settings such as text-to-speech, voice commands, screen readers, visual adjustments (like larger fonts or higher contrast), and guided access can help children with NDD engage more independently with their devices. Such tools can assist in learning, communication, and even play, offering children a way to express themselves, build social skills, and engage with educational content in ways that traditional methods may not allow. Yet, without adequate awareness and guidance on how to use these features, their benefits remain largely untapped.
+
+One of the most important insights from this situation is the need for better awareness and education around the use of technology in supporting children with NDD. Many parents, caregivers, and educators are unfamiliar with the resources already at their disposal. This highlights a crucial opportunity to bridge the gap between device ownership and practical usage through targeted educational initiatives.
+
+Workshops, webinars, and boot-camps aimed at parents, teachers,children and healthcare providers at lower costs so  that they can learn and utilize  technology  to  provide essential guidance to their children/ ward and also help others in providing knowledge regarding these accessibility features. Teachers should also be trained to  work with children with disabilities and consult with counselors to provide optimal support for children.Many children with NDD struggle with basic tasks, hence there is a need for  educational contents that offer step-to-step easy-to-follow online tutorials for children so they can continue learning and thrive  
+
+
+
+\section{Future Works}
+
+
+\begin{itemize}
+    \item \textbf{Develop Comprehensive Educational Programs:} Create workshops, webinars, and boot camps  at lower costs,for parents, caregivers, teachers, children and healthcare providers to increase their awareness and competence in utilizing accessibility features on everyday devices. These programs should be designed to educate caregivers on how to effectively use smartphones, tablets,laptops and other technological devices to support the development of children with NDD and how to tackle on effective communication with their children to understand their problems and work on de-addiction side of technology . The workshops, can build communities for support 
+    
+    \item \textbf{Teacher Training and Counselor Integration:} Educators should receive specialized training to work effectively with children with disabilities, integrating technology in their teaching and providing emotional support. Collaboration with counselors can help provide a more structured support system, enhancing children's learning outcomes and emotional well-being while also detecting signs of abuse children while face while interacting with peers.
+    
+    \item \textbf{Create Easy-to-Follow Educational Content for Children with NDD:} Develop step-by-step easy to follow  online tutorials and interactive educational content aimed specifically at children with NDD with varying levels of difficulty. These materials should be simple, engaging, and accessible, allowing children to independently engage in learning activities suited to their abilities. The educational contents would be revised for them or there should be an alternative form of assessment for their development.  
+    
+    
+    \item \textbf{Collaboration with Technology Developers:} Work with developers to create new or enhance existing accessibility tools that are specifically designed for children with NDD. By interacting with developers, we can introduce new perspective and limit bias  that might be present in design, ensuring that they are optimized for children with diverse cognitive and sensory needs and comes at flexible costs to improve accessibility 
+    
+\end{itemize}
+
+
+
+
+%%
+%% The next two lines define the bibliography style to be used, and
+%% the bibliography file.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{bibtext}
+
+%%
+\end{document}
+\endinput
+%%
+%% End of file `main.tex'.
